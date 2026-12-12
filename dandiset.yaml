@@ -3,6 +3,7 @@
 # and obtained from the dandiarchive.
 '@context': 
   https://raw.githubusercontent.com/dandi/schema/master/releases/0.7.0/context.json
+about: []
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
@@ -11,11 +12,10 @@ assetsSummary:
   numberOfFiles: 0
   schemaKey: AssetsSummary
 citation: 'Adler, Cyprian S.; Schwarz, Friedrich; Kerger, Hannah Zoé; Sreekrishnapurath
-  Variyam, Hari Prasad; Ruschmeyer, Tabea Selam; Bode, Laslo Addy; Preuss, Felix;
-  Vogel, Julian; Nessler, Stefan; Stadelmann, Christine; Priesemann, Viola; Wolf,
-  Fred; Schönekeß, Markus; Barbéry, Joséphine; Diaz, Laura; Franz, Jonas; Schottdorf,
-  Manuel; Neef, Andreas (2026) NeuroDisco: spike trains of cortical cultures under
-  patterned light stimulation (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/002174/draft'
+  Variyam, Hari Prasad; Ruschmeyer, Tabea Selam; Bode, Laslo Addy; Schönekeß, Markus;
+  Barbéry, Joséphine; Schottdorf, Manuel; Neef, Andreas (2026) NeuroDisco: spike trains
+  of cortical cultures under patterned light stimulation (Version draft) [Data set].
+  DANDI Archive. https://dandiarchive.org/dandiset/002174/draft'
 contributor:
 - identifier: 0009-0005-0135-119X
   includeInCitation: true
@@ -54,42 +54,6 @@ contributor:
   roleName:
   - dcite:Author
   schemaKey: Person
-- identifier: 0009-0000-0184-3243
-  includeInCitation: true
-  name: Preuss, Felix
-  roleName:
-  - dcite:Author
-  schemaKey: Person
-- identifier: 0009-0004-3157-7993
-  includeInCitation: true
-  name: Vogel, Julian
-  roleName:
-  - dcite:Author
-  schemaKey: Person
-- identifier: 0009-0007-8710-5233
-  includeInCitation: true
-  name: Nessler, Stefan
-  roleName:
-  - dcite:Author
-  schemaKey: Person
-- identifier: 0000-0003-1766-5458
-  includeInCitation: true
-  name: Stadelmann, Christine
-  roleName:
-  - dcite:Author
-  schemaKey: Person
-- identifier: 0000-0001-8905-5873
-  includeInCitation: true
-  name: Priesemann, Viola
-  roleName:
-  - dcite:Author
-  schemaKey: Person
-- identifier: 0000-0002-7068-3762
-  includeInCitation: true
-  name: Wolf, Fred
-  roleName:
-  - dcite:Author
-  schemaKey: Person
 - includeInCitation: true
   name: Schönekeß, Markus
   roleName:
@@ -98,18 +62,6 @@ contributor:
 - identifier: 0009-0009-7404-320X
   includeInCitation: true
   name: Barbéry, Joséphine
-  roleName:
-  - dcite:Author
-  schemaKey: Person
-- identifier: 0000-0001-8173-4871
-  includeInCitation: true
-  name: Diaz, Laura
-  roleName:
-  - dcite:Author
-  schemaKey: Person
-- identifier: 0000-0001-7523-6622
-  includeInCitation: true
-  name: Franz, Jonas
   roleName:
   - dcite:Author
   schemaKey: Person
@@ -136,6 +88,7 @@ description: "Spike-sorted units of the nine recordings behind the data figures 
   https://github.com/goecidbn/neurodisco_paper.\n\nVersion 1 holds what the figures
   need: the waveform columns of the units table are NaN. A later version might add
   the waveforms in volts."
+ethicsApproval: []
 id: DANDI:002174/draft
 identifier: DANDI:002174
 keywords:
@@ -170,3 +123,4 @@ schemaKey: Dandiset
 schemaVersion: 0.7.0
 url: https://dandiarchive.org/dandiset/002174/draft
 version: draft
+wasGeneratedBy: []
