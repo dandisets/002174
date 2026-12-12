@@ -20,9 +20,9 @@ assetsSummary:
     schemaKey: MeasurementTechniqueType
   - name: surgical technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 148333673
-  numberOfFiles: 4
-  numberOfSubjects: 4
+  numberOfBytes: 340180451
+  numberOfFiles: 9
+  numberOfSubjects: 9
   schemaKey: AssetsSummary
   species:
   - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10090
@@ -91,7 +91,8 @@ contributor:
   roleName:
   - dcite:Author
   schemaKey: Person
-- identifier: 0000-0003-4445-7478
+- email: aneef@gwdg.de
+  identifier: 0000-0003-4445-7478
   includeInCitation: true
   name: Neef, Andreas
   roleName:
