@@ -76,6 +76,7 @@ contributor:
   name: Neef, Andreas
   roleName:
   - dcite:Author
+  - dcite:ContactPerson
   schemaKey: Person
 dateCreated: '2026-12-12T00:52:14.821444+00:00'
 description: "Spike-sorted units of the nine recordings behind the data figures of
