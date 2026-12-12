@@ -7,6 +7,15 @@ about: []
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
+acknowledgement: "CSA and FS were supported by the Else-Kröner-Fresenius Doctoral
+  College of the University Medical Center Göttingen. CSA, FS and HZK were supported
+  by the German Academic Scholarship Foundation (Studienstiftung des Deutschen Volkes).
+  MS was supported by the Boehringer Ingelheim Foundation.\nThis work was supported
+  by the Bundesministerium für Bildung und Forschung (BMBF, Federal Ministry of Education
+  and Research) grant 01GQ0811, 01GQ1005B, 01GQ0922; Volkswagen Foundation ZN2632
+  & \"Niedersächsisches Vorab\". Deutsche Forschungsgemeinschaft (DFG, German Research
+  Foundation https://www.dfg.de/en) under Germany's Excellence Strategy - EXC 2067/1-
+  390729940 (to FW), and Project ID 528760423 (CRC 1690) (to AN and FW)."
 assetsSummary:
   approach:
   - name: electrophysiological approach
@@ -99,6 +108,66 @@ contributor:
   - dcite:Author
   - dcite:ContactPerson
   schemaKey: Person
+- identifier: https://ror.org/03zcxha54
+  includeInCitation: false
+  name: Else Kröner-Fresenius-Stiftung
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- identifier: https://ror.org/05xwwfy96
+  includeInCitation: false
+  name: German Academic Scholarship Foundation (Studienstiftung des Deutschen Volkes)
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- identifier: https://ror.org/03tx8dq56
+  includeInCitation: false
+  name: Boehringer Ingelheim Foundation
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: 01GQ0811
+  identifier: https://ror.org/04pz7b180
+  includeInCitation: false
+  name: Federal Ministry of Education and Research (BMBF)
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: 01GQ1005B
+  identifier: https://ror.org/04pz7b180
+  includeInCitation: false
+  name: Federal Ministry of Education and Research (BMBF)
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: 01GQ0922
+  identifier: https://ror.org/04pz7b180
+  includeInCitation: false
+  name: Federal Ministry of Education and Research (BMBF)
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: ZN2632
+  identifier: https://ror.org/03bsmfz84
+  includeInCitation: false
+  name: Volkswagen Foundation (Niedersächsisches Vorab)
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: EXC 2067/1 - 390729940
+  identifier: https://ror.org/018mejw64
+  includeInCitation: false
+  name: Deutsche Forschungsgemeinschaft (DFG)
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: 528760423 (CRC 1690)
+  identifier: https://ror.org/018mejw64
+  includeInCitation: false
+  name: Deutsche Forschungsgemeinschaft (DFG)
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
 dateCreated: '2026-12-12T00:52:14.821444+00:00'
 description: "Spike-sorted units of the nine recordings behind the data figures of
   the NeuroDisco preprint. Primary cortical cultures of newborn mice (P0), transduced
@@ -109,8 +178,15 @@ description: "Spike-sorted units of the nine recordings behind the data figures 
   which sets the light power. The code that makes the figures from these files is
   https://github.com/goecidbn/neurodisco_paper.\n\nVersion 1 holds what the figures
   need: the waveform columns of the units table are NaN. A later version might add
-  the waveforms in volts."
-ethicsApproval: []
+  the waveforms in volts.\n\nAll procedures were performed in accordance with German
+  law on animal research and registered with the animal protection offices of the
+  University Medical Center Göttingen and the University of Göttingen under the licenses
+  T 23.13 and T2-2025."
+ethicsApproval:
+- identifier: T 23.13
+  schemaKey: EthicsApproval
+- identifier: T2-2025
+  schemaKey: EthicsApproval
 id: DANDI:002174/draft
 identifier: DANDI:002174
 keywords:
