@@ -216,6 +216,13 @@ relatedResource:
   resourceType: dcite:Software
   schemaKey: Resource
   url: https://github.com/goecidbn/neurodisco_paper
+- identifier: doi:10.5281/zenodo.25140158
+  name: 'NeuroDisco: code of the figures (all versions)'
+  relation: dcite:IsReferencedBy
+  repository: Zenodo
+  resourceType: dcite:Software
+  schemaKey: Resource
+  url: https://doi.org/10.5281/zenodo.25140158
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.7.0
